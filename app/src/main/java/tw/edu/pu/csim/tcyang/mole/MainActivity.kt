@@ -18,6 +18,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableLongStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -45,7 +46,7 @@ class MainActivity : ComponentActivity() {
 
 @Composable
 fun MoleScreen() {
-    var counter by remember { mutableLongStateOf(0) }
+    var counter by rememberSaveable { mutableLongStateOf(0) }
     Box (
         modifier = Modifier.fillMaxSize(),
         Alignment.Center
